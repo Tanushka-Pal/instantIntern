@@ -18,7 +18,7 @@ export async function POST(request: NextRequest) {
       Provide helpful, encouraging guidance as a mentor would.`,
     })
 
-    return result.toDataStreamResponse()
+    return result.toDataStreamResponse()//dsjsdvu 
   } catch (error) {
     console.error("Error in mentor chat:", error)
     return NextResponse.json({ success: false, error: "Failed to process chat" }, { status: 500 })
